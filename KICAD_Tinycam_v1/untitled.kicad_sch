@@ -2444,7 +2444,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07a6c360-d7e5-4fc8-ac2b-5253cca6407e")
-		(property "Reference" "D22"
+		(property "Reference" "D17"
 			(at 94.488 42.926 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2518,7 +2518,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "D22")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -2535,7 +2535,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22944ace-10d4-4a4c-966e-c42f29e4961e")
-		(property "Reference" "R25"
+		(property "Reference" "R29"
 			(at 41.656 30.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2599,7 +2599,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "R25")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -2616,7 +2616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "233da3ac-cf1a-4ccb-8f74-86dcd458c8f0")
-		(property "Reference" "D21"
+		(property "Reference" "D16"
 			(at 94.488 39.116 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2690,7 +2690,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "D21")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -2707,7 +2707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b2a0dac-8a6f-40b8-ae6c-6355adc57033")
-		(property "Reference" "C40"
+		(property "Reference" "C43"
 			(at 80.01 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2730,7 +2730,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D13.0mm_P5.00mm"
 			(at 81.28 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2772,7 +2772,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "C40")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -2790,7 +2790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61f29279-ed64-4bd3-b542-f1dcffadc04e")
-		(property "Reference" "J12"
+		(property "Reference" "J15"
 			(at 35.56 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2857,7 +2857,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "J12")
+					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -2874,7 +2874,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d7a913f-d286-4545-ab8d-f072fd92913e")
-		(property "Reference" "R26"
+		(property "Reference" "R30"
 			(at 61.976 43.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2938,7 +2938,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "R26")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -2955,7 +2955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f073551-1868-45ed-b0fc-e28406ae6403")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR068"
 			(at 86.36 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3015,7 +3015,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "#PWR058")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -3033,7 +3033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77f3faf9-ffab-4098-88f3-7d1fcf2264de")
-		(property "Reference" "U3"
+		(property "Reference" "U11"
 			(at 49.1333 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3115,7 +3115,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "U3")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -3133,7 +3133,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f921605-b943-44e2-88d2-5425f83d4765")
-		(property "Reference" "Q2"
+		(property "Reference" "Q4"
 			(at 71.12 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3198,7 +3198,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "Q2")
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -3216,7 +3216,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0df8fa7-bbe6-4a48-a292-0f337b3c3385")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR066"
 			(at 34.29 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3276,7 +3276,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "#PWR056")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -3293,7 +3293,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a54aa3b4-28f2-49d5-bdf4-89fb1ffb110d")
-		(property "Reference" "C38"
+		(property "Reference" "C41"
 			(at 69.85 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3316,7 +3316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D13.0mm_P5.00mm"
 			(at 71.12 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3358,7 +3358,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "C38")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -3376,7 +3376,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7d293d5-24e6-4dc1-ab6d-448c81b4440a")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR064"
 			(at 29.21 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3436,7 +3436,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "#PWR054")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -3453,7 +3453,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bdaa5b79-6c42-4094-8d49-24b08f08f6f3")
-		(property "Reference" "C8"
+		(property "Reference" "C40"
 			(at 64.77 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3475,7 +3475,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D13.0mm_P5.00mm"
 			(at 66.04 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3517,7 +3517,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "C8")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -3534,7 +3534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf10d42b-27bf-45be-875d-b94f8696fcb1")
-		(property "Reference" "R27"
+		(property "Reference" "R31"
 			(at 61.976 48.514 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3598,7 +3598,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "R27")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -3615,7 +3615,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c53984be-cf44-4129-9a12-b96058601b4c")
-		(property "Reference" "C39"
+		(property "Reference" "C42"
 			(at 74.93 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3638,7 +3638,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D13.0mm_P5.00mm"
 			(at 76.2 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3680,7 +3680,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "C39")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -3697,7 +3697,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9248397-6e6c-46ea-a836-22cb49e1eddf")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR067"
 			(at 58.42 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3757,7 +3757,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "#PWR057")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -3774,7 +3774,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd443be4-63a3-43f7-b438-87b99bbb938c")
-		(property "Reference" "D20"
+		(property "Reference" "D15"
 			(at 94.488 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +3848,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "D20")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -3866,7 +3866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1f605b5-eeff-4aee-ba4f-1277e0f24a94")
-		(property "Reference" "D18"
+		(property "Reference" "D13"
 			(at 61.2775 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3928,7 +3928,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "D18")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -3945,7 +3945,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3580b48-6155-4795-ab3f-a2042d6b2803")
-		(property "Reference" "L4"
+		(property "Reference" "L2"
 			(at 46.736 28.448 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4009,7 +4009,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "L4")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -4026,7 +4026,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3606423-ed49-421c-9546-9bfc1284ebc2")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR065"
 			(at 29.21 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4086,7 +4086,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "#PWR055")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -4103,7 +4103,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1d92fc1-f359-4952-8237-3aaaeaef2775")
-		(property "Reference" "C41"
+		(property "Reference" "C44"
 			(at 85.09 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4126,7 +4126,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D13.0mm_P5.00mm"
 			(at 86.36 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4168,7 +4168,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "C41")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -4185,7 +4185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e881c160-3d04-4b90-93cd-e231b9427951")
-		(property "Reference" "D19"
+		(property "Reference" "D14"
 			(at 94.488 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4259,7 +4259,7 @@
 		(instances
 			(project "Tinycam_v1"
 				(path "/24bdde80-4b56-4860-bdc9-dfb68b456e7c/222e40ed-b0dc-44a8-b7a6-69fcdd726fa4"
-					(reference "D19")
+					(reference "D14")
 					(unit 1)
 				)
 			)

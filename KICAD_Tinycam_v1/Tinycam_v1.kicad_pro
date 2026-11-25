@@ -648,17 +648,13 @@
         "uuid": "24bdde80-4b56-4860-bdc9-dfb68b456e7c"
       }
     ],
-    "used_designators": "#PWR39,#PWR41,#PWR48",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "24bdde80-4b56-4860-bdc9-dfb68b456e7c",
       "Корневой лист"
-    ],
-    [
-      "222e40ed-b0dc-44a8-b7a6-69fcdd726fa4",
-      "Impulse_led_pcb"
     ]
   ],
   "text_variables": {},
